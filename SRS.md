@@ -1,3 +1,39 @@
+1.Introduction
+Nowadays many of the people of the world are suffering from Covid-19 . Since independence Bangladesh achieved
+much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
+So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic
+situation
+1.1 Purpose
+In this pandemic situation, WHO declared us for staying at home. But, for continuing our regular life, people
+have to get out of the house to complete their basics needs. So that our vision is that people need not go out
+from home for completing their basic needs. People can complete their basic needs like Food, Treatment, and
+Accommodation in one platform.
+1.2 Intended Audience
+This Software Requirements document is intended for:
+• Developers
+• Project tester
+• End users
+1.3 Intended Use
+Developers: Developers are responsible for the design and maintenance of software programs for any operating systems or applications, such as word processing or database management systems. Developers create
+software programs customized for a specific organization, or software that is suitable for a wide variety of
+consumers or business users.
+Testers: Testing is a critical part of the development process.Test programs to ensure that they meet the
+requirements of the specification and that they are free of errors, known as bugs. Developers test the programs
+by entering data and trying out all program functions. They may also ask users to try test versions of programs
+to ensure that they are easy to use.
+Users: At last users they can use this application and give their valuable feedback to us. 
+1.4 Product Scope
+This project is being taken so that the people can get good service from this site with lower expenditure.
+The main purpose of our project is to satisfied our users and reduce Covid-19 infection. In this project, we
+concerned about the plan and design of our site. In this project there will be many functions, choices, and
+offers for users.
+•Here People can search for their needs easily and very fast staying at their home.
+•Also farmers can sell their product staying their house.
+•The product quality will be maintained very strictly.
+•For online payment users' security will be maintained.
+•For delivery man he can take his remuneration at any time from the admin office. ‘
+
+
 2.3 Operating Environment
 our project will be a website so we can run it any operating system. We will make our database using Mysql.
 So if any one can want to test it he will run it using Mysql localhost. When we complete it fully then we will
