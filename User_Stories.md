@@ -4,11 +4,11 @@ As a user
 I want to search my product
 So that, I can be confirmed whether my product is available or not.
 Confirmation/Acceptance:
- User has to put the product name on the search .
- User can put product name in upper case or lower case but the spelling must
+ The user has to put the product name on the search.
+ User can put the product name in upper case or lower case but the spelling must
 have to be correct.
- If the product is available in the site then it will visible in front page.
- If the input is not available in the site then user will see a blank page.
+ If the product is available on the site then it will visible in the front page.
+ If the input is not available in the site then the user will see a blank page.
 ============================2==============================
 As a user
 I want to select any categories product
@@ -28,6 +28,16 @@ Confirmation/Acceptance:
 product.
  User can change the size of the product.
  User can change the colour of the product . 
+=============================4=============================
+As a user
+I want to add any product in cart.
+So that, I can see select my product and reserve it for me..
+Confirmation/Acceptance:
+ User has to click the add to cart option.
+ User can change the quantity of the product.
+ User can see per product price and total price of his/her products.
+ User can also delete the product from the cart.
+ User can also go the shopping option or checkout option.
 ============================5==============================
 As a user
 I want to checkout my product..
