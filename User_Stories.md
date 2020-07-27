@@ -1,3 +1,5 @@
+[User_Stories](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/User_Stories.pdf)
+
 Project Type: Basic Needs Management System
 ============================1==============================
 As a user
