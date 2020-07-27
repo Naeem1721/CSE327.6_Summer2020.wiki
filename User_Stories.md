@@ -1,3 +1,33 @@
+Project Type: Basic Needs Management System
+============================1==============================
+As a user
+I want to search my product
+So that, I can be confirmed whether my product is available or not.
+Confirmation/Acceptance:
+ User has to put the product name on the search .
+ User can put product name in upper case or lower case but the spelling must
+have to be correct.
+ If the product is available in the site then it will visible in front page.
+ If the input is not available in the site then user will see a blank page.
+============================2==============================
+As a user
+I want to select any categories product
+So that, I can my wanted category product .
+Confirmation/Acceptance:
+ User can select any category which will available in this site.
+ If user select any category then he/she can find only his/her selected types of
+product
+ If his/her selected category is empty then he/she will see a blank page.
+============================3==============================
+As a user
+I want to see any product information.
+So that, I can get better understand whether the product is okay for me or not.
+Confirmation/Acceptance: 
+ User has to click on the product.
+ If user click the product then he/she can see all the information about this
+product.
+ User can change the size of the product.
+ User can change the colour of the product . 
 ============================5==============================
 As a user
 I want to checkout my product..
