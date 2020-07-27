@@ -3,7 +3,7 @@
 Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved
 much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
 So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic
-situation
+situation.
 1.1 Purpose
 In this pandemic situation, WHO declared us for staying at home. But, for continuing our regular life, people
 have to get out of the house to complete their basics needs. So that our vision is that people need not go out
