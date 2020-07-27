@@ -1,5 +1,5 @@
 1.Introduction
-Nowadays many of the people of the world are suffering from Covid-19 . Since independence Bangladesh achieved
+Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved
 much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
 So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic
 situation
@@ -33,7 +33,57 @@ offers for users.
 •For online payment users' security will be maintained.
 •For delivery man he can take his remuneration at any time from the admin office. ‘
 
-
+2.Overall Description
+This project has some specific goals such as to decrease the suffering of common people and give them proper
+marketing service. Here user can get all their basic needs services from our project. Users can search product,buy
+products which are their basic needs in this pandemic situation
+2.1 User Classes and Characteristics
+There are four types user in our system. They are :
+• Buyer
+• Seller
+• Admin
+• Developer
+Buyer: Buyer has the full right to take any kind of decisions. According to his decision admin and
+developer can update the system.
+Seller: Also seller has the full right to take any kind of decisions like the buyer. According to his decision admin
+and developer can update the system
+Admin: Admin has the full access to the system which means admin is able to manage any activity with
+regard to the system. The admin can change any information stored in the database system. He can add,
+delete, edit, update any information. He is the highest privileged user who can access to the system.
+Developer: Developer has the right to change/update any feature. He can also change the user interface and
+can introduce a new design for the system.
+In our system we have some goad and also we have some wanted user. They are :
+• Farmer
+• Businessman
+• Job holder
+• Unemployed people
+Farmer: Farmers can sell their products staying their home by registering our site. They can capture the
+picture of his goods and upload it to our site with its price.If the admin can accept their goods with its asking
+price then farmer can get a confirmation message and our worker will go to a farmers house, take his goods
+by giving him money.
+Businessman: Businessmen who have small or large companies like garments, shoe companies, Pharmacy shops, etc. They can capture the picture of their goods and upload it to our site with its price. If the admin can accept
+his goods with its asking price then the farmer can get a confirmation message and our worker will go to
+a farmers' house, take his goods by giving him money. Also, businessmen are our targeted buyers so also they can
+buy their product from this site.
+Job holder: Govt and privet job holders are our targeted customers or user.
+Unemployed people: They can register our site by giving their contact and other information.
+2.2 User Needs
+Farmer: Farmer means producer here farmer can sell his goods by our site. He will have to give his product
+information on our site and if its quality is OK then we give him a conform message. After buying we will renew its price and upload it to our site. At last, buyers will buy it on our site and we will provide it in buyers' houses.
+Businessman: Any Businessman who have the necessary goods, they can sell us by this site.If their product is
+OK, then we will buy it and upload it to our site. At last, people can buy this product staying in their house. Also,
+this businessman can buy their other need from this site
+Conscious people: people who are conscious of this pandemic situation they can buy their products
+from this site staying their home.
+Capitalists: People who live in the capital they more necessity about this site because pandemic is worse in
+the capital. So people can not go outside to buy their needs.
+Unemployed people: People who have no jobs can get a delivery job from this site. many people lost
+their job in this pandemic .so they can register this site and get delivery job.
+2.3 Operating Environment
+our project will be a website so we can run it in any operating system. We will make our database using Mysql.
+So if anyone can want to test it he will run it using Mysql localhost. When we complete it fully then we will
+host it and anyone can access it using an internet connection. We wish it work perfectly and it reduces our crisis
+during this pandemic.
 2.3 Operating Environment
 our project will be a website so we can run it any operating system. We will make our database using Mysql.
 So if any one can want to test it he will run it using Mysql localhost. When we complete it fully then we will
