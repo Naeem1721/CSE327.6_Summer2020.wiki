@@ -1,4 +1,5 @@
-[SRS](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/SRS.pdf)1.Introduction
+[SRS.pdf](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/SRS.pdf)
+1.Introduction
 Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved
 much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
 So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic
