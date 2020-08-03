@@ -1,6 +1,6 @@
 [SRS.pdf](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/SRS.pdf)
 1.Introduction
-Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved
+Nowadays many of the people of the world are suffering from Covid-19. Since independence, Bangladesh achieved
 much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
 So, for this reason, we have to make a new system where anyone can find his/her needs during this pandemic
 situation.
@@ -48,8 +48,7 @@ Buyer: Buyer has the full right to take any kind of decision. According to his d
 The developer can update the system.
 Seller: Also the seller has the full right to take any kind of decisions like the buyer. According to his decision, admin
 and developer can update the system
-Admin: Admin has full access to the system which means admin is able to manage any activity with
-regard to the system. The admin can change any information stored in the database system. He can add,
+Admin: Admin has full access to the system which means admin can manage any activity about the system. The admin can change any information stored in the database system. He can add,
 delete, edit, update any information. He is the highest privileged user who can access to the system.
 Developer: Developer has the right to change/update any feature. He can also change the user interface and
 can introduce a new design for the system.
@@ -88,7 +87,7 @@ during this pandemic.
 2.3 Operating Environment
 our project will be a website so we can run it in any operating system. We will make our database using Mysql.
 So if anyone can want to test it he will run it using Mysql localhost. When we complete it fully then we will
-host it and anyone can access it using an internet connection. We wish it work perfectly and it reduce our crisis
+host it and anyone can access it using an internet connection. We wish it work perfectly and it reduces our crisis
 during this pandemic.
 2.4 Constraints
 Technical Constraints:
@@ -149,7 +148,7 @@ Windows 10,8,7, A browser like google chrome which supports CSS, HTML JavaScript
 3.2 Non Functional Requirements
 There are many other types of Non-Functional Requirements, all of which can have a critical impact on the
 performance, scalability, and usability of our site.
-• Security: It is important to specify the level of security. Our site automatically log out all users after a
+• Security: It is important to specify the level of security. Our site automatically logs out all users after a
 certain period of inactivity. The user’s web browser will never display their password.
 • Privacy: Our system will have Data back up option so that damage or crush data can be recovered by
 using data backup.
