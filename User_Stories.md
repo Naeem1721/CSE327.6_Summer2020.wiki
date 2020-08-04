@@ -26,7 +26,7 @@ Project Type: Basic Needs Management System,<br>
 
 =============================3=============================<br>
 
-**As a **user <br>
+**As a**user <br>
 **I want to** see the review summery.<br>
 **So that**, I can get a clear idea about my searching  product.<br>
 **Confirmation/Acceptance:**<br>
@@ -69,8 +69,8 @@ Project Type: Basic Needs Management System,<br>
 
 ===========================6===============================<br>
 
-**As a **user <br>
-**I want to **chat with admin<br>
+**As a**user <br>
+**I want to**chat with admin<br>
 **So that**, I can talk about my problem with admin<br>
 **Confirmation/Acceptance:**<br>
 •	User has to login first.<br>
@@ -78,8 +78,8 @@ Project Type: Basic Needs Management System,<br>
 •	If all admin are busy then user will see a message that “Try again later”.<br>
 •	If admin accept the users request then user will talk with  the admin about his problem.`<br>
 ===========================7===============================<br>
-**As a **delivery man<br>
-**I want to **confirm the admin .<br>
+**As a**delivery man<br>
+**I want to**confirm the admin .<br>
 **So that**, I can get order from admin panel.<br>
 **Confirmation/Acceptance:**<br>
 •	User have to register first.<br>
@@ -89,8 +89,8 @@ Project Type: Basic Needs Management System,<br>
 
 =============================8=============================<br>
 
-**As a **user <br>
-**I want to **cancel my order.<br>
+**As a**user <br>
+**I want to**cancel my order.<br>
 **So that**, I can maintain my current demand.<br>
 **Confirmation/Acceptance:**<br>
 •	User can cancel the order any reason<br>
@@ -102,7 +102,7 @@ Project Type: Basic Needs Management System,<br>
 
 ===========================9===============================<br>
 **As a** user <br>
-**I want to **sell my product.<br>
+**I want to**sell my product.<br>
 **So that**, I can get money and meet my needs.<br>
 **Confirmation/Acceptance:**<br>
 •	User have to register with his/her correct address .<br>
@@ -120,7 +120,7 @@ Project Type: Basic Needs Management System,<br>
 
 
 =============================10============================<br>**As a** user <br>
-**I want to **check corona virus possibility in my body.<br>
+**I want to**check corona virus possibility in my body.<br>
 **So that**, I get a better idea  about my body condition during this pandemic. <br>
 **Confirmation/Acceptance:**<br>
 •	User have to put his body information in this site.<br>
