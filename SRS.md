@@ -153,10 +153,10 @@ using data backup.<br>
 internet connection will good.<br>
 • Accessibility: Our site will ensure the basic accessibility standards form.<br>
 • Searching speed: In our site users will search their needs very fast.<br>
-**• Quality**  <br>
-     •Correctness: Our product quality will be 100 percent quality full and admin will ensure this.<br>
-     •Usability: Our sits Usability will very high because It will satisfy the maximum number of uses need.<br>
-     •Maintainability: The admin panel will maintain the server for better services. They always try
+• Quality:  <br>
+    &nbsp;&nbsp; &nbsp;&nbsp;•Correctness: Our product quality will be 100 percent quality full and admin will ensure this.<br>
+    &nbsp;&nbsp; &nbsp;&nbsp;•Usability: Our sits Usability will very high because It will satisfy the maximum number of uses need.<br>
+   &nbsp;&nbsp;  &nbsp;&nbsp;•Maintainability: The admin panel will maintain the server for better services. They always try
 to update it.<br>
-     •Availability: Our site will available to store the user request and give them different services according
+    &nbsp;&nbsp; &nbsp;&nbsp;•Availability: Our site will available to store the user request and give them different services according
 to their request.
