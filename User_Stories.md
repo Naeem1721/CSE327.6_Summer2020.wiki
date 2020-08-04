@@ -1,7 +1,7 @@
 [User_Stories In doc](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/User%20story%20pdf.pdf)
 
 ### ###  User Stories<br>
-Project Type: Basic Needs Management System,<br>
+Project Type: **Basic Needs Management System**<br>
 ============================1==============================<br>**As a** user
 **I want to** search my product<br>
 **So that**, I can be confirmed  whether my product is available or not.<br>
