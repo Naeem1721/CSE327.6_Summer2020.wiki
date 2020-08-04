@@ -1,111 +1,128 @@
-[User_Stories](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/User_Stories.pdf)
-
-Project Type: Basic Needs Management System
-============================1==============================
-As a user
+User Stories
+Project Type: Basic Needs Management System,<br>
+============================1==============================<br>As a user 
 I want to search my product
-So that, I can be confirmed whether my product is available or not.
+So that, I can be confirmed  whether my product is available or not.
 Confirmation/Acceptance:
- The user has to put the product name on the search.
- User can put the product name in upper case or lower case but the spelling must
-have to be correct.
- If the product is available on the site then it will visible on the front page.
- If the input is not available on the site then the user will see a blank page.
-============================2==============================
-As a user
-I want to select any categories product
-So that, I can my wanted category product.
+•	User has to put the product name on the search .
+•	User can put product name in  upper case or lower case but the spelling must have to be correct.
+•	If the product is available in the site then it will visible in front page.
+•	If the input is not available in the site then user will see some product suggestion which is related to his searching product.
+•	Also user will see the product which contain some special offers.
+=============================2=============================
+
+As a user 
+I want to add any product  in cart.
+So that, I can see select my product and continue the buying process.
 Confirmation/Acceptance:
- User can select any category which will available in this site.
- If user select any category then he/she can find only his/her selected types of
-product
- If his/her selected category is empty then he/she will see a blank page.
-============================3==============================
-As a user
-I want to see any product information.
-So, I can get a better understanding of whether the product is okay for me or not.
-Confirmation/Acceptance: 
- User has to click on the product.
- If user click the product then he/she can see all the information about this
-product.
- Users can change the size of the product.
- Users can change the color of the product. 
-=============================4=============================
-As a user
-I want to add any product to the cart.
-So, I can see select my product and reserve it for me.
+•	First of all user will see the product information and he will confirm that it will ok for him.
+•	User has to click the add to cart option
+•	User can change the quantity of the product.
+•	User can see per product price and total price of his/her products. 
+•	User can also delete the product from the cart.
+•	User can also go the shopping option or checkout option.
+
+=============================3=============================
+
+As a user 
+I want to see the review summery.
+So that, I can get a clear idea about my searching  product.
 Confirmation/Acceptance:
- The user has to click the add to cart option.
- Users can change the quantity of the product.
- Users can see per product price and the total price of his/her products.
- Users can also delete the product from the cart.
- Users can also go to the shopping option or checkout option.
-============================5==============================
-As a user
-I want to check out my product.
-So, I can see my selected product payment information and find a payment
-method.
+•	User can see and give review for any product.
+•	Here user can see last one weeks review of his wanted product.
+•	If maximum review will good then user can think to buy this product
+•	If maximum review is bad for a single product then the admin panel will remove the product and try to upgrade it.
+•	User can give his review through comments and star.
+
+============================4==============================As a user 
+I want to checkout my product..
+So that, I can see my selected product payment information and find a payment method.
 Confirmation/Acceptance:
- The user has to go to the checkout option.
- Users have to give his/her address information. 
- The user has to confirm his/her correct address.
- Users can recheck their product information.
- Users will find two payment options online and offline.
- Users can choose one payment option.
+•	User has to go the checkout option..
+•	User have to give his/her address information.
+•	User has to confirm his/her correct address.
+•	User can recheck his product information.
+•	User will find two payment option  online and offline.
+•	User can choose one payment option.
+•	If user choose offline payment then he will give the payment to the delivery man.
+•	If user choose online option then he can pay through his card.
+•	For online pay the system will check is the user card is ok or not,is the card has sufficient balance or not.
+•	Ater payment user will gat an conformation message.
+
+=============================5=============================
+
+As a user 
+I want to book any product.
+So that, I can buy the product later.
+Confirmation/Acceptance:
+•	First user have to go booking option.
+•	For booking any product user have to pay 40 percent of his product.
+•	If payment is ok then user will get an conformation message
+•	If user book any product then he has to take the delivery within 7 days.\
+•	If user cancel his booking product within 7 days then he will get 20 percent refund.
+•	User can get his refund through his card.
+
+
+
+
 ===========================6===============================
-As a user
-I want to go to the payment option.
-So, I can pay for my product and get home delivery.
+
+As a user 
+I want to chat with admin
+So that, I can talk about my problem with admin
 Confirmation/Acceptance:
- If the user choose the offline payment method then he/she can see his/her delivery
-man information.
- If user choose online payment method then he/she have to give his/her card
-information like card name, number, expiry date.
- Card information will be checked then the user will get paid access.
- For online payment, if user give cards all information then he/she will find
-his/her delivery confirmation from admin.
+•	User has to login first.
+•	The system will take some time to connect the user with admin.
+•	If all admin are busy then user will see a message that “Try again later”
+•	If admin accept the users request then user will talk with  the admin about his problem.`
 ===========================7===============================
-As a user
-I want to see the order confirmation message.
-So, I can know whether my order is confirmed by admin or not.
-Confirmation/Acceptance:
- The user has to wait some times.
- After some time he/she will see a confirmation message.
- If the message is ok then his/her product delivery process will start
- Users can see the delivery man's information on his site.
- If the message is sorry then he/she will retry another time. 
-===========================8===============================
 As a delivery man
-I want to confirm the admin.
-So, I can get an order from the admin panel.
+I want to confirm the admin .
+So that, I can get order from admin panel.
 Confirmation/Acceptance:
- Users have to register first.
- The user has to see whether the delivery location is ok for me or not.
- If the delivery location is ok then he/she will confirm to the admin.
- Admin then give him/her permission to take a product from admin/store
-room/shop.
+•	User have to register first.
+•	User has to see whether the delivery location is ok for me or not.
+•	If the delivery location is ok then he/she will confirm to the admin.
+•	Admin then give him/her permission to take product from admin/store room/shop.
+
+=============================8=============================
+
+As a user 
+I want to cancel my order.
+So that, I can maintain my current demand.
+Confirmation/Acceptance:
+•	User can cancel the order any reason
+•	If user cancel order within 10 minutes then he will get 100 percent refund through card.
+•	If  user cancel his order before he get the delivery then he will get only 70 percent refund.
+
+•	After canceling the product it will remove from users order list
+
+
 ===========================9===============================
-As a user
+As a user 
 I want to sell my product.
-So, I can get money and meet my needs.
+So that, I can get money and meet my needs.
 Confirmation/Acceptance:
- Users have to register with his/her correct address.
- User has to capture a picture of his /her product and upload it with other
-information.
- Here admin will set a minimum quantity level for the product
- Users must have to include a fixed price.
- If the admin is accepted his/her product then he/she will get a confirmation
- Users will get money when the delivery man will come and take the product. 
-=============================10============================
-As a user
-I want to check the coronavirus possibility in my body.
-So, I get a better idea about my body condition during this pandemic.
+•	User have to register with his/her correct address .
+•	User have to capture picture of  his /her product and upload it with other information.
+•	Here admin will set a minimum quantity level for product
+•	User must have to include a fixed price.
+•	If admin is accept his/her product then he/she will get an confirmation
+•	User will get money when the delivery man will come and take the product.
+
+
+
+
+
+
+
+
+=============================10============================As a user 
+I want to check corona virus possibility in my body.
+So that, I get a better idea  about my body condition during this pandemic. 
 Confirmation/Acceptance:
- Users have to put their body information on this site.
- Then this site will analysis his/her data and compare it with corona
-symptom.
- After processing data this site will give him/her an approximate result like
-he/she have to consult with the doctor immediately or stay 14 days home
-isolation or seasonal disease.
- If he/she will not get any feedback then he/she will have to think that he/she is
-ok for that day. 
+•	User have to put his body information in this site.
+•	Then this site will analysis his/her data and compare it with corona symptom.
+•	After processing data this site will give him/her an approximate result like he/she have to consult with doctor immediately or stay 14 days home isolation or seasonal disease.
+•	If he/she will not get any feedback then he/she will have think that he/she is ok for that day.
+
