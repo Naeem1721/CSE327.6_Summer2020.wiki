@@ -1,3 +1,5 @@
+
+[SRS In Pdf](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/CSE327.6_SRS.pdf)
 Chapter 1
 Introduction
 Nowadays many of the people of world is suffering from Covid-19 . Since independence Bangladesh achieved
