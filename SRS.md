@@ -1,6 +1,6 @@
 
 [SRS In Pdf](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/CSE327.6_SRS.pdf)
-Chapter 1<br><br>
+<br><br>Chapter 1<br><br>
 Introduction<br>
 Nowadays many of the people of the world are suffering from Covid-19. Since independence Bangladesh achieved
 much progress in the basic needs domain, but this virus can extract major services from the basic needs system.
@@ -105,7 +105,7 @@ the Price will become high sometimes.<br>
 •We assume that the user has a good internet connection.<br>
 •We assume that users can read English and understand its Bengali meaning.<br>
 •We assume users have the habit of using any online ordering site.<br><br>
-Chapter 3<br>
+Chapter 3<br><br>
 Requirements<br>
 There are two types of requirements on our site. The requirements are:<br>
 • Functional requirements<br>
@@ -153,10 +153,10 @@ using data backup.<br>
 internet connection will good.<br>
 • Accessibility: Our site will ensure the basic accessibility standards form.<br>
 • Searching speed: In our site users will search their needs very fast.<br>
-• Quality : <br>
-•Correctness: Our product quality will be 100 percent quality full and admin will ensure this.<br>
-•Usability: Our sits Usability will very high because It will satisfy the maximum number of uses need.<br>
-•Maintainability: The admin panel will maintain the server for better services. They always try
+• Quality  <br>
+     •Correctness: Our product quality will be 100 percent quality full and admin will ensure this.<br>
+     •Usability: Our sits Usability will very high because It will satisfy the maximum number of uses need.<br>
+     •Maintainability: The admin panel will maintain the server for better services. They always try
 to update it.<br>
-•Availability: Our site will available to store the user request and give them different services according
+     •Availability: Our site will available to store the user request and give them different services according
 to their request.
