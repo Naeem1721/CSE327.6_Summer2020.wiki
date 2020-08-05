@@ -1,1 +1,0 @@
-[Meeting minuets 1 ](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/meeting%20time.pdf)
