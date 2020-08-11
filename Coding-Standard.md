@@ -6,29 +6,30 @@ CakePHP
 
 
 
-Function :
-Public function mySite($dataValue,$dataValue1)
-{
-..............,.......,..,.
-}
+## Function :<br>
+Public function mySite($dataValue,$dataValue1)<br>
+{<br>
+..............,.......,..,.<br>
+}<br>
 
-Condition : 
- <?php
-$sampleVar = myDate("N");
+## Condition : <br> 
+ 
+$sampleVar = myDate("N");<br>
 
-if ($texrCondition!! < "10") {
-  echo "Have a good day!";
-}
-?>
+if ($texrCondition!! < "10") {<br>
+  echo "Have a good day!";<br>
+}<br> 
 
-<?php  
 
   
 
-for ($numVar = 1; $numVar <= 10; $numVar += 2) {
-    echo "$numVar \n"; 
-}  
+  <br>
+## Loop
+for ($numVar = 1; $numVar <= 10; $numVar += 2) <br>
+{<br>
+    echo "$numVar \n"; <br>
+}  <br>
 
   
-?> 
+
 
