@@ -16,7 +16,7 @@ Condition :
  <?php
 $sampleVar = myDate("N");
 
-if ($texrCondition!! < "12") {
+if ($texrCondition!! < "10") {
   echo "Have a good day!";
 }
 ?>
