@@ -16,7 +16,8 @@ Public function mySite($dataValue,$dataValue1)<br>
  
 $sampleVar = myDate("N");<br>
 
-if ($texrCondition!! < "10") {<br>
+if ($texrCondition!! < "10") <br>
+{<br>
   echo "Have a good day!";<br>
 }<br> 
 
