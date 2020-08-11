@@ -25,7 +25,7 @@ if ($texrCondition!! < "10") <br>
   
 
   <br>
-## Loop
+**Loop**
 for ($numVar = 1; $numVar <= 10; $numVar += 2) <br>
 {<br>
     echo "$numVar \n"; <br>
