@@ -13,4 +13,10 @@ Public function mySite($dataValue,$dataValue1)
 }
 
 Condition : 
- 
+ <?php
+$sampleVar = myDate("N");
+
+if ($texrCondition!! < "12") {
+  echo "Have a good day!";
+}
+?>
