@@ -1,0 +1,1 @@
+Everything will be available on Slack channel
