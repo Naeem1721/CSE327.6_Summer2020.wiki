@@ -1,1 +1,1 @@
-[Trello](https://trello.com/b/aeZGR2tr/cse3276summer2020group-3)
+[Slack](https://app.slack.com/client/T018GH5AESU/learning-slack)
