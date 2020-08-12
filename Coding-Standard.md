@@ -31,27 +31,8 @@ for ($numVar = 1; $numVar <= 10; $numVar += 2) <br>
 {<br>
     echo "$numVar \n"; <br>
 }  <br>
-PSR-1 Basic Coding Standard <br>
-The more basic parts of PHP coding standards are defined in PSR-<br>
-1. For example:<br>
-• Only <?php or <?= are allowed for PHP tags<br>
-• Files must be in UTF-8 without BOM(Byte Order Mark)<br>
-• Namespaces and class names must follow the standards in<br>
-PSR-0 and PSR-4<br>
-• Class names must be defined in UpperCamelCase<br>
-• Class variables must be defined in UPPER_SNAKE_CASE<br>
-• Method names must be defined in camelCase<br>
-Standard functions in PHP are defined in snake_case but in PSR-<br>
-1, method names must be defined in camelCase. There are no
-explicit rules for variable and property names, so We can use
-whichever style We like, but it is noted that they should be
-consistent. For example, defining normal properties in camelCase
-and static properties in UpperCamelCase like below:<br>
-class Something<br>
-{<br>
-public $normalPropterty;<br>
-public static $StaticProperty;<br>
-}<br>PSR-2 Coding Style Guide<br>
+
+<br>PSR-2 Coding Style Guide<br>
 PSR-2 is an extension of the PSR-1 coding standard. Some
 examples of its contents are:<br>
 • We must follow PSR-1 coding standards<br>
