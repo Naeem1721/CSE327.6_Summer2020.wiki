@@ -1,8 +1,9 @@
-Camel Case
+
 Camel Case (ex: someVar, someClass, somePackage.xyz).
 
-OR
-PSR-2
+
+PSR-2<br>
+CakePhp<br>
 
 
 
