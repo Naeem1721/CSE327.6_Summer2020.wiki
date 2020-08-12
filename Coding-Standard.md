@@ -32,7 +32,7 @@ for ($numVar = 1; $numVar <= 10; $numVar += 2) <br>
     echo "$numVar \n"; <br>
 }  <br>
 
-<br>PSR-2 Coding Style Guide<br>
+<br>## PSR-2 Coding Style Guide<br>
 PSR-2 is an extension of the PSR-1 coding standard. Some
 examples of its contents are:<br>
 • We must follow PSR-1 coding standards<br>
