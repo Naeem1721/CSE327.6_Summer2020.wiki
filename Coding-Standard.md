@@ -1,5 +1,5 @@
 
-Camel Case (ex: someVar, someClass, somePackage.xyz).
+Camel Case (ex:someVar,someClass,somePackage.xyz).
 
 
 PSR-2<br>
