@@ -1,1 +1,2 @@
 ![1](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/p4.PNG)
+![2](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/p3.PNG)![3](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/p5.PNG)
