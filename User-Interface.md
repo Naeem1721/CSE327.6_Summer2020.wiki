@@ -1,5 +1,6 @@
 
-![![Cancel Order](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/Order%20Cancel.PNG)![1]]
+![Cancel Order](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/Order%20Cancel.PNG)
+![1]
 (https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/p4.PNG)
 
 (https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/Review%20page.PNG)
