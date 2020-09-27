@@ -2,13 +2,12 @@
 Then create " phpunit.xml " file with this code,<br><br>
 
 <?xml version="1.0" encoding="UTF-8"?><br><br>
-
 <phpunit bootstrap="vendor/autoload.php"<br>
         colors="true"<br>
         verbose="true"><br>
     <testsuits><br>
         <testsuits name="unit"><br>
-            <directory>tests</directory><br>
+        <directory>tests</directory><br>
         </testsuits><br>
     </testsuits><br>
 </phpunit><br><br>
