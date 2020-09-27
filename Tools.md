@@ -1,6 +1,4 @@
 **Framework** <br>
-Laravel Framework version 8.x <br>
-**Documentation too**
-
-<br>
+Laravel Framework version 8.x <br><br>
+**Documentation tool**<br>
 Larecipes
