@@ -19,100 +19,100 @@ play_arrow<br><br>
 brightness_4<br>
 class Student  <br>
 { <br>
-    private String rollNo; <br>
-    private String name; <br><br>
+    private String rollNo; 
+    private String name; 
      
-    public String getRollNo()  <br>
-    { <br>
-        return rollNo; <br>
-    } <br><br>
+    public String getRollNo() 
+    { 
+        return rollNo; 
+    } 
      
-    public void setRollNo(String rollNo)  <br>
-    { <br>
-        this.rollNo = rollNo; <br>
-    } <br><br>
+    public void setRollNo(String rollNo)  
+    {
+        this.rollNo = rollNo; 
+    } 
      
-    public String getName()  <br>
-    { <br>
-        return name; <br>
-    } <br><br>
+    public String getName()  
+    { 
+        return name; 
+    }
      
-    public void setName(String name)  <br>
-    { <br>
-        this.name = name; <br>
-    } <br>
-} <br><br>
+    public void setName(String name)  
+    { 
+        this.name = name; 
+    } 
+} 
   
-class StudentView  <br>
-{ <br>
-    public void printStudentDetails(String studentName, String studentRollNo) <br>
-    { <br>
-        System.out.println("Student: "); <br>
-        System.out.println("Name: " + studentName); <br>
-        System.out.println("Roll No: " + studentRollNo); <br>
-    } <br>
-} <br><br>
+class StudentView  
+{ 
+    public void printStudentDetails(String studentName, String studentRollNo) 
+    { 
+        System.out.println("Student: "); 
+        System.out.println("Name: " + studentName); 
+        System.out.println("Roll No: " + studentRollNo); 
+    } 
+} 
   
-class StudentController  <br>
-{ <br>
-    private Student model; <br>
-    private StudentView view; <br><br>
+class StudentController  
+{ 
+    private Student model; 
+    private StudentView view; 
   
-    public StudentController(Student model, StudentView view) <br>
-    { <br>
-        this.model = model; <br>
-        this.view = view; <br>
-    } <br><br>
+    public StudentController(Student model, StudentView view) 
+    { 
+        this.model = model; 
+        this.view = view; 
+    } 
   
-    public void setStudentName(String name) <br>
-    { <br>
-        model.setName(name);         <br>
-    } <br><br>
+    public void setStudentName(String name) 
+    { 
+        model.setName(name);         
+    } 
   
-    public String getStudentName() <br>
-    { <br>
-        return model.getName();         <br>
-    } <br><br>
+    public String getStudentName() 
+    { 
+        return model.getName();         
+    } 
   
-    public void setStudentRollNo(String rollNo) <br>
-    { <br>
-        model.setRollNo(rollNo);         <br>
-    } <br><br>
+    public void setStudentRollNo(String rollNo) 
+    {
+        model.setRollNo(rollNo);        
+    } 
   
-    public String getStudentRollNo() <br>
-    { <br>
-        return model.getRollNo();         <br>
-    } <br><br>
+    public String getStudentRollNo()
+    { 
+        return model.getRollNo();        
+    } 
   
-    public void updateView() <br>
-    {                 <br>
-        view.printStudentDetails(model.getName(), model.getRollNo()); <br>
-    }     <br>
-} <br><br>
+    public void updateView() 
+    {                 
+        view.printStudentDetails(model.getName(), model.getRollNo()); 
+    }     
+} 
   
-class MVCPattern  <br>
-{ <br>
-    public static void main(String[] args)  <br>
-    { <br>
-        Student model  = retriveStudentFromDatabase(); <br><br>
+class MVCPattern  
+{ 
+    public static void main(String[] args)  
+    { 
+        Student model  = retriveStudentFromDatabase(); 
   
-        StudentView view = new StudentView(); <br><br>
+        StudentView view = new StudentView(); 
   
-        StudentController controller = new StudentController(model, view); <br><br>
+        StudentController controller = new StudentController(model, view); 
   
-        controller.updateView(); <br><br>
+        controller.updateView(); 
   
-        controller.setStudentName("Vikram Sharma"); <br><br>
+        controller.setStudentName("Vikram Sharma"); 
   
-        controller.updateView(); <br>
-    } <br><br>
+        controller.updateView(); 
+    }
   
-    private static Student retriveStudentFromDatabase() <br>
-    { <br>
-        Student student = new Student(); <br>
-        student.setName("CSE327"); <br>
-        student.setRollNo("1721"); <br>
-        return student; <br>
-    } <br><br>
+    private static Student retriveStudentFromDatabase() 
+    { 
+        Student student = new Student(); 
+        student.setName("CSE327"); 
+        student.setRollNo("1721"); 
+        return student; 
+    } 
       
 }
