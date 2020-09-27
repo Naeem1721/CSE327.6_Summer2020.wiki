@@ -5,8 +5,7 @@ Then create " phpunit.xml " file with this code,<br><br>
 
 <phpunit bootstrap="vendor/autoload.php"<br>
         colors="true"<br>
-        verbose="true"<br>
-><br>
+        verbose="true"><br>
     <testsuits><br>
         <testsuits name="unit"><br>
             <directory>tests</directory><br>
