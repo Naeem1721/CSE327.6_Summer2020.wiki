@@ -1,4 +1,5 @@
- By using " composer require phpunit/phpunit --div " command at the command window, download the PHP unit package. <br>
+**We select phpunit for testing**
+By using " composer require phpunit/phpunit --div " command at the command window, download the PHP unit package. <br>
 Then create " phpunit.xml " file with this code,<br><br>
 
 xml version="1.0" encoding="UTF-8"<br>
