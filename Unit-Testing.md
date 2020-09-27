@@ -1,15 +1,15 @@
  By using " composer require phpunit/phpunit --div " command at the command window, download the PHP unit package. <br>
 Then create " phpunit.xml " file with this code,<br><br>
 
-<?xml version="1.0" encoding="UTF-8"?>
- <phpunit bootstrap="vendor/autoload.php"
-         colors="true"
-         verbose="true">
-     <testsuits>
-         <testsuits name="unit">
-             <directory>tests</directory>
-         </testsuits>
-     </testsuits>
+<?xml version="1.0" encoding="UTF-8"?><br>
+ <phpunit bootstrap="vendor/autoload.php"<br>
+         colors="true"<br>
+         verbose="true"><br>
+     <testsuits><br>
+         <testsuits name="unit"><br>
+             <directory>tests</directory><br>
+         </testsuits><br>
+     </testsuits><br>
  </phpunit><br><br>
 Finally, we check our PHPUnit...
 
