@@ -15,6 +15,6 @@ phpunit bootstrap="vendor/autoload.php"<br>
 </phpunit>
 Finally, we check our PHPUnit...
 
-![](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/binoy/unit%20testing.PNG)
+![](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/Binoy/unit%20testing.PNG)
 
 [tutorial](https://www.youtube.com/watch?v=cRVkchE5kuE&list=PLe30vg_FG4OTsFRc1eWppZfYwZdMlLuhE&index=4&ab_channel=Bitfumes)
