@@ -87,3 +87,4 @@ class ReviewsController extends Controller
     }
 }
 
+![Output](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/documentation.PNG)
