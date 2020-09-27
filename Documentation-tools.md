@@ -8,7 +8,7 @@ Our project name BasicNeed Management so first we have to go our project forder 
 composer require binarytorch/larecipe_<br>
  
 Then run the install command.<br>
-php artisan larecipe:install_<br>
+php artisan larecipe:install<br>
 
 Visit your app domain with /docs endpoint. That's it.<br>
 
