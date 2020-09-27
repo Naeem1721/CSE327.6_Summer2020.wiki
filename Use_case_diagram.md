@@ -1,1 +1,1 @@
-[Use case diagram](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/master/Use_Case_Diagram.uml.zargo)
+[Use case diagram](https://github.com/Naeem1721/CSE327.6_Summer2020/blob/zerin/Use_Case_Diagram.uml.zargo)
